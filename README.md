@@ -1,6 +1,6 @@
 # System Threat Forecaster
 
-Can antivirus settings, operating system details and hardware characteristics help predict whether a machine reported malware? This project compares five classifiers on antivirus telemetry from 100,000 machines in the [System Threat Forecaster dataset](https://www.kaggle.com/competitions/System-Threat-Forecaster/data).
+Can antivirus settings, operating system details and hardware characteristics help predict whether a machine reported malware? This project compares five classifiers on antivirus telemetry from 100,000 machines in the System Threat Forecaster dataset.
 
 **AdaBoost achieved 59.96% validation accuracy**, up from 51.81% for logistic regression. LightGBM finished just nine correct predictions behind AdaBoost across 15,000 validation machines.
 
